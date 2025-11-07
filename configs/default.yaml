@@ -1,0 +1,8 @@
+seed: 1337
+train:
+  adam_steps: 4000
+  adam_lr: 0.002
+  lbfgs: true
+loss:
+  alpha_bc: 1.0
+  lam_reg: 1.0e-5
