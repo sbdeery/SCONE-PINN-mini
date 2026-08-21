@@ -34,7 +34,7 @@ python -m scripts.eval_pinn_pde \
   --colloc 6000
 ```
 
-For a more heavily optimized run, the script also exposes L-BFGS polishing, scheduler, resampling, network-width/depth, and boundary-weight options.
+The script also exposes L-BFGS polishing, learning-rate scheduling, collocation resampling, network-width/depth, and boundary-weight options.
 
 ## One Newton step
 
@@ -50,6 +50,8 @@ python scripts/train_step.py \
   --device cuda:0
 ```
 
+The Newton-step script saves its trained potential under `artifacts/<run_id>/`.
+
 ## Compact SCONE loop
 
 ```bash
@@ -64,8 +66,6 @@ python scripts/run_scone.py \
   --lbfgs 1 \
   --device cuda:0
 ```
-
-Run artifacts are written under `artifacts/<run_id>/`.
 
 ## Scope
 
