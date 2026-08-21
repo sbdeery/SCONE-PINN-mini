@@ -58,12 +58,7 @@ The Newton-step script saves its trained potential under `artifacts/<run_id>/`.
 python scripts/run_scone.py \
   --exp gauss2gauss \
   --iters 6 \
-  --domain box \
-  --bounds "[-6,6]" \
-  --bc neumann \
   --colloc 8192 \
-  --adam 3000 \
-  --lbfgs 1 \
   --device cuda:0
 ```
 
